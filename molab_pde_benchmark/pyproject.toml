@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "molab-bm001-fisher-kpp"
+version = "1.0.0"
+description = "MoLab-BM-001: Verified 1D Fisher-KPP reaction-diffusion tumor growth PDE benchmark by Mathematical Oncology Lab Pakistan (MoLab Pakistan)."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [
+  { name = "Dr. Seemab Mehmood", email = "seemabmehmood26@gmail.com" },
+  { name = "Mathematical Oncology Lab Pakistan (MoLab Pakistan)", email = "molabpakistan@gmail.com" }
+]
+maintainers = [
+  { name = "MoLab Pakistan", email = "molabpakistan@gmail.com" }
+]
+keywords = [
+  "mathematical-oncology",
+  "fisher-kpp",
+  "reaction-diffusion",
+  "glioblastoma",
+  "pde-benchmark",
+  "scientific-computing",
+  "verification",
+  "molab-pakistan"
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+  "Topic :: Scientific/Engineering :: Mathematics",
+  "Topic :: Scientific/Engineering :: Physics"
+]
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.12",
+  "matplotlib>=3.8"
+]
+
+[project.optional-dependencies]
+test = [
+  "pytest>=8.0"
+]
+
+[project.urls]
+Homepage = "https://sites.google.com/view/molab-pakistan/home"
+Repository = "https://github.com/molabpk/molab-bm001-fisher-kpp"
+DOI = "https://doi.org/10.5281/zenodo.24827980"
+"Lead Author ORCID" = "https://orcid.org/0000-0001-6769-9483"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v"
+
+[tool.setuptools.packages.find]
+include = ["src*"]
