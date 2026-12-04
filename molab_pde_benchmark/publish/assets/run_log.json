@@ -1,0 +1,142 @@
+{
+  "runs": [
+    {
+      "timestamp_utc": "2026-12-03T19:40:18.480347+00:00",
+      "label": "gbm_clinical_1yr",
+      "seed": 42,
+      "parameters": {
+        "D": 0.03,
+        "rho": 0.012,
+        "K": 1000000.0,
+        "L": 100.0,
+        "T": 365.0
+      },
+      "discretization": {
+        "nx": 400,
+        "dx": 0.25,
+        "dt": 0.7782515991471215,
+        "dt_requested": null,
+        "n_steps": 469,
+        "n_snapshots": 74,
+        "spatial_order": 4,
+        "integrator": "rk4",
+        "cfl_safety": 0.8
+      },
+      "stability": {
+        "r_diffusion": 0.3735607675906183,
+        "r_reaction": 0.009339019189765457,
+        "cfl": 0.7186542701657546,
+        "cfl_max": 0.9,
+        "dt_max": 0.9746361613782091,
+        "is_stable": true
+      },
+      "tolerances": {
+        "l2_rel_tol": 1e-06,
+        "mass_rel_tol": 1e-12,
+        "evs_rel_tol": 0.005
+      },
+      "diagnostics": {
+        "mass_initial": 3963327.297606011,
+        "mass_final": 13086929.790590767,
+        "mass_rel_change": 2.3020058168034048,
+        "u_min": -2.218871058306551e-126,
+        "u_max": 999219.055096324,
+        "u_final_min": 5.128070809584599e-61,
+        "u_final_max": 982221.2091025524
+      },
+      "wall_clock_seconds": 0.11229699999967124
+    },
+    {
+      "timestamp_utc": "2026-12-03T19:40:19.281798+00:00",
+      "label": "minimal_wave_speed_benchmark",
+      "seed": 42,
+      "parameters": {
+        "D": 1.0,
+        "rho": 1.0,
+        "K": 1.0,
+        "L": 180.0,
+        "T": 70.0
+      },
+      "discretization": {
+        "nx": 720,
+        "dx": 0.25,
+        "dt": 0.023224950232249502,
+        "dt_requested": null,
+        "n_steps": 3014,
+        "n_snapshots": 141,
+        "spatial_order": 4,
+        "integrator": "rk4",
+        "cfl_safety": 0.8
+      },
+      "stability": {
+        "r_diffusion": 0.37159920371599203,
+        "r_reaction": 0.023224950232249502,
+        "cfl": 0.7198836763186525,
+        "cfl_max": 0.9,
+        "dt_max": 0.029035878846309884,
+        "is_stable": true
+      },
+      "tolerances": {
+        "l2_rel_tol": 1e-06,
+        "mass_rel_tol": 1e-12,
+        "evs_rel_tol": 0.005
+      },
+      "diagnostics": {
+        "mass_initial": 2.5066282746310007,
+        "mass_final": 135.416268457091,
+        "mass_rel_change": 53.02327494172448,
+        "u_min": -4.969049139713232e-58,
+        "u_max": 0.9999999999999971,
+        "u_final_min": 8.618483083156921e-20,
+        "u_final_max": 0.9999999999999971
+      },
+      "wall_clock_seconds": 0.8008191999997507
+    },
+    {
+      "timestamp_utc": "2026-12-03T19:40:19.548577+00:00",
+      "label": "ablowitz_zeppetella_exact",
+      "seed": 42,
+      "parameters": {
+        "D": 1.0,
+        "rho": 1.0,
+        "K": 1.0,
+        "L": 120.0,
+        "T": 5.0
+      },
+      "discretization": {
+        "nx": 1000,
+        "dx": 0.12,
+        "dt": 0.005399568034557235,
+        "dt_requested": null,
+        "n_steps": 926,
+        "n_snapshots": 51,
+        "spatial_order": 4,
+        "integrator": "rk4",
+        "cfl_safety": 0.8
+      },
+      "stability": {
+        "r_diffusion": 0.374970002399808,
+        "r_reaction": 0.005399568034557235,
+        "cfl": 0.7199383243401966,
+        "cfl_max": 0.9,
+        "dt_max": 0.006750038255784217,
+        "is_stable": true
+      },
+      "tolerances": {
+        "l2_rel_tol": 1e-06,
+        "mass_rel_tol": 1e-12,
+        "evs_rel_tol": 0.005
+      },
+      "diagnostics": {
+        "mass_initial": 59.709425818227906,
+        "mass_final": 69.91563311677601,
+        "mass_rel_change": 0.17093125848536267,
+        "u_min": 3.2421252819851965e-21,
+        "u_max": 0.9999999999994668,
+        "u_final_min": 2.559112722525862e-17,
+        "u_final_max": 0.9999999999994668
+      },
+      "wall_clock_seconds": 0.25566119999894
+    }
+  ]
+}
