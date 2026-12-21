@@ -1,0 +1,52 @@
+{
+  "title": "MoLab Glioblastoma PDE Benchmark Suite (v2.0.0): BM-001 (1D Fisher–KPP), BM-002 (3D Anisotropic Resection & Stupp Chemoradiation), and BM-003 (Longitudinal Clinical MRI Benchmark)",
+  "upload_type": "software",
+  "version": "2.0.0",
+  "language": "eng",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Mehmood, Seemab",
+      "affiliation": "Mathematical Oncology Lab Pakistan (MoLab Pakistan)",
+      "orcid": "0000-0001-6769-9483"
+    },
+    {
+      "name": "Mathematical Oncology Lab Pakistan (MoLab Pakistan)",
+      "affiliation": "Pakistan"
+    }
+  ],
+  "description": "<p><strong>MoLab Glioblastoma PDE Benchmark Suite (v2.0.0)</strong> by <strong>Mathematical Oncology Lab Pakistan (MoLab Pakistan)</strong> expands the inaugural 1D analytical benchmark (<strong>MoLab-BM-001</strong>) with two full 3D translational neuro-oncology benchmarks: <strong>MoLab-BM-002</strong> (3D anisotropic white/gray matter reaction–diffusion + surgical resection + Stupp-protocol radiotherapy &amp; temozolomide pharmacokinetics) and <strong>MoLab-BM-003</strong> (offline HIPAA DICOM de-identification, SimpleITK 3D rigid longitudinal MRI registration, Optuna TPE Bayesian parameter calibration, and recurrence contour benchmarking).</p><p><strong>Verified Highlights (Pinned Seed 42):</strong></p><ul><li><strong>MoLab-BM-001 (1D Analytical Baseline):</strong> 67/67 pytest checks passed, Ablowitz–Zeppetella exact traveling-wave L<sub>2</sub> error <code>2.79e-9</code>, Neumann mass drift <code>3.55e-16</code>.</li><li><strong>MoLab-BM-002 (3D Brain &amp; Stupp Therapy Engine):</strong> 3D Finite-Volume harmonic-mean face diffusivities (<code>D_white = 5 * D_gray</code>, <code>D_csf = 0</code>) with strict zero-flux skull, ventricular CSF, and surgical resection cavity boundaries; 3D anisotropic-grid mass conservation drift <code>4.55e-15</code>; <code>2.20x</code> net white-matter vs. gray-matter invasion front advance; <code>13.5x</code> Day-180 tumor burden suppression under Gross Total Resection + 60 Gy/30-fraction Linear-Quadratic RT + 1.8h half-life temozolomide PK/PD.</li><li><strong>MoLab-BM-003 (Longitudinal Clinical MRI Benchmark):</strong> End-to-end 3D SimpleITK rigid registration (2.0 mm isotropic grid, compatible with LUMIERE, UPenn-GBM, UCSF-PDGM, and anonymized local DICOMs) + parallel Optuna TPE fitting of patient-specific <code>(D_white, rho)</code>, achieving <strong>0.957 T1Gd Dice</strong> (<code>HD95 = 1.33 mm</code>) and <strong>0.965 T2-FLAIR Dice</strong> (<code>HD95 = 2.00 mm</code>), cutting 95% Hausdorff margin error nearly in half versus isotropic constant-diffusion models (<code>3.82 mm</code>).</li></ul>",
+  "keywords": [
+    "mathematical oncology",
+    "glioblastoma modeling",
+    "reaction-diffusion PDE",
+    "Fisher-KPP equation",
+    "Stupp protocol chemoradiation",
+    "Linear-Quadratic radiotherapy",
+    "temozolomide pharmacokinetics",
+    "longitudinal MRI registration",
+    "Bayesian parameter estimation",
+    "scientific verification benchmark",
+    "open science",
+    "MoLab Pakistan"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://sites.google.com/view/molab-pakistan/home",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.24827980",
+      "relation": "isNewVersionOf",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/molabpk/molab-bm001-fisher-kpp",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "Code is licensed under MIT; benchmark reference datasets, documentation, and publication figures are licensed under CC-BY-4.0. Research & benchmarking software only; not cleared for primary clinical diagnosis or surgical navigation. Contact: molabpakistan@gmail.com | Lead Author: seemabmehmood26@gmail.com"
+}

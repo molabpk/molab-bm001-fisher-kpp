@@ -1,0 +1,31 @@
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Clinical / synthetic MRI NIfTI caches (never commit patient or bulky volumetric scratch data)
+data/public_mri/*
+data/preprocessed/*
+data/local_mri_anon/*
+data/atlases/*
+!data/public_mri/.gitkeep
+!data/preprocessed/.gitkeep
+!data/local_mri_anon/.gitkeep
+!data/atlases/.gitkeep
+!bm001_baseline/.gitkeep
+
+# Local release zip staging
+release_bundles/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+.github/
+

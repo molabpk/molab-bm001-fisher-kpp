@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use MoLab-BM-001, MoLab-BM-002, or MoLab-BM-003 in research, benchmarks, or teaching, please cite this suite using the metadata below."
+type: software
+title: "MoLab Glioblastoma PDE Benchmark Suite: BM-001 (1D Fisher–KPP), BM-002 (3D Anisotropic Resection & Stupp Therapy), and BM-003 (Longitudinal Clinical MRI Benchmark)"
+version: "2.0.0"
+date-released: "2026-12-21"
+license: "MIT"
+abstract: >-
+  Open-science computational neuro-oncology benchmark suite published by
+  Mathematical Oncology Lab Pakistan (MoLab Pakistan), led by Dr. Seemab Mehmood.
+  Combines MoLab-BM-001 (verified 1D Fisher-KPP reaction-diffusion baseline,
+  67/67 analytical checks), MoLab-BM-002 (3D anisotropic white/gray matter Finite-Volume
+  solver with zero-flux skull/CSF/cavity Neumann boundaries, surgical resection,
+  60 Gy Linear-Quadratic radiotherapy, and 1-compartment temozolomide PK/PD),
+  and MoLab-BM-003 (offline HIPAA DICOM de-identification, SimpleITK 3D rigid
+  longitudinal MRI registration, and parallel Optuna TPE Bayesian parameter
+  calibration achieving 0.957 T1Gd Dice and 0.965 T2-FLAIR Dice).
+authors:
+  - family-names: "Mehmood"
+    given-names: "Seemab"
+    orcid: "https://orcid.org/0000-0001-6769-9483"
+    email: "seemabmehmood26@gmail.com"
+    affiliation: "Mathematical Oncology Lab Pakistan (MoLab Pakistan)"
+    country: "PK"
+  - name: "Mathematical Oncology Lab Pakistan (MoLab Pakistan)"
+    email: "molabpakistan@gmail.com"
+    website: "https://sites.google.com/view/molab-pakistan/home"
+    country: "PK"
+contact:
+  - family-names: "Mehmood"
+    given-names: "Seemab"
+    orcid: "https://orcid.org/0000-0001-6769-9483"
+    email: "seemabmehmood26@gmail.com"
+  - name: "MoLab Pakistan"
+    email: "molabpakistan@gmail.com"
+keywords:
+  - mathematical oncology
+  - glioblastoma modeling
+  - reaction-diffusion PDE
+  - Stupp protocol chemoradiation
+  - longitudinal MRI calibration
+  - Bayesian optimization
+  - scientific verification benchmark
+  - MoLab Pakistan
+url: "https://sites.google.com/view/molab-pakistan/home"
+repository-code: "https://github.com/molabpk/molab-bm001-fisher-kpp"
+doi: "10.5281/zenodo.25487997"

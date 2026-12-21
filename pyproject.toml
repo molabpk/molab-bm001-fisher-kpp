@@ -1,0 +1,73 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "molab-gbm-pde-benchmarks"
+version = "2.0.0"
+description = "MoLab Pakistan Open-Science Glioblastoma PDE Benchmark Suite: BM-001 (1D Fisher-KPP), BM-002 (3D Anisotropic Resection & Stupp Chemoradiation), and BM-003 (Longitudinal Clinical MRI Calibration)."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [
+  { name = "Dr. Seemab Mehmood", email = "seemabmehmood26@gmail.com" },
+  { name = "Mathematical Oncology Lab Pakistan (MoLab Pakistan)", email = "molabpakistan@gmail.com" }
+]
+maintainers = [
+  { name = "MoLab Pakistan", email = "molabpakistan@gmail.com" }
+]
+keywords = [
+  "mathematical-oncology",
+  "glioblastoma",
+  "reaction-diffusion",
+  "fisher-kpp",
+  "stupp-protocol",
+  "radiotherapy",
+  "temozolomide",
+  "longitudinal-mri",
+  "pde-benchmark",
+  "molab-pakistan"
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Healthcare Industry",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+  "Topic :: Scientific/Engineering :: Mathematics"
+]
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.12",
+  "matplotlib>=3.8",
+  "nibabel>=5.2",
+  "SimpleITK>=2.3",
+  "optuna>=3.6",
+  "scikit-image>=0.22",
+  "pandas>=2.1",
+  "pydicom>=2.4"
+]
+
+[project.optional-dependencies]
+test = [
+  "pytest>=8.0"
+]
+
+[project.urls]
+Homepage = "https://sites.google.com/view/molab-pakistan/home"
+Repository = "https://github.com/molabpk/molab-bm001-fisher-kpp"
+DOI = "https://doi.org/10.5281/zenodo.25487997"
+"Lead Author ORCID" = "https://orcid.org/0000-0001-6769-9483"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests", "bm002_3d_therapy"]
+addopts = "-v"
+
+[tool.setuptools.packages.find]
+include = ["src*", "bm002_3d_therapy*", "bm003_mri_benchmark*"]

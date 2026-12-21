@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MoLab-BM-001: 1D Fisher–KPP Tumor Growth Benchmark | Mathematical Oncology Lab Pakistan</title>
+  <title>MoLab Glioblastoma PDE Benchmarks (BM-001, BM-002 &amp; BM-003 v2.0) | Mathematical Oncology Lab Pakistan</title>
   <meta name="description" content="Inaugural open-science computational oncology benchmark published by Mathematical Oncology Lab Pakistan (MoLab Pakistan). Audit-grade 1D Fisher–KPP reaction–diffusion PDE solver passing 67/67 independent analytical and traveling-wave checks." />
   <meta name="keywords" content="Mathematical Oncology Lab Pakistan, MoLab Pakistan, Fisher-KPP, Glioblastoma, Tumor Growth Simulation, Reaction-Diffusion PDE, Scientific Verification Benchmark, Open Science" />
   <meta name="author" content="Dr. Seemab Mehmood, Mathematical Oncology Lab Pakistan (MoLab Pakistan)" />
@@ -677,6 +677,7 @@
         <a href="#figure">Results Figure</a>
         <a href="#methods">Specification</a>
         <a href="#verification">67/67 Audit</a>
+        <a href="#bm002-bm003"><strong>BM-002 &amp; BM-003 (3D + MRI)</strong></a>
         <a href="https://github.com/molabpk/molab-bm001-fisher-kpp" target="_blank" rel="noopener">GitHub (@molabpk)</a>
         <a href="#reproduce" class="nav-cta">Reproduce &amp; Cite</a>
       </nav>
@@ -691,15 +692,15 @@
           <img src="assets/molab-emblem.png" alt="MoLab Pakistan Official Logo" />
         </div>
         <div class="hero-badges" style="margin-bottom:0;">
-          <span class="pill pill-primary">Inaugural Benchmark &bull; MoLab-BM-001</span>
-          <a class="pill pill-primary" href="https://doi.org/10.5281/zenodo.24827980" target="_blank" rel="noopener" style="text-decoration:none;">DOI: 10.5281/zenodo.24827980</a>
-          <span class="pill pill-neutral">Release v1.0.0 &bull; December 2026</span>
+          <span class="pill pill-primary">Suite v2.0.0 &bull; BM-001 &bull; BM-002 &bull; BM-003</span>
+          <a class="pill pill-primary" href="https://doi.org/10.5281/zenodo.25487997" target="_blank" rel="noopener" style="text-decoration:none;">DOI (v2.0): 10.5281/zenodo.25487997</a>
+          <span class="pill pill-neutral">December 2026 Release</span>
           <span class="pill pill-neutral">MIT &amp; CC-BY-4.0 Open Science</span>
         </div>
       </div>
-      <h1>1D Fisher–KPP Reaction–Diffusion <span>Tumor Growth Benchmark</span></h1>
+      <h1>Glioblastoma Reaction–Diffusion, <span>3D Stupp Therapy &amp; Clinical MRI Suite</span></h1>
       <p class="hero-lead">
-        The foremost open-science computational oncology benchmark published by <strong>Mathematical Oncology Lab Pakistan (MoLab Pakistan)</strong>—providing an audit-grade glioblastoma invasion solver with zero-flux Neumann boundaries, mandatory pre-stepping CFL enforcement, and 67 independent analytical verification tests.
+        Open-science computational neuro-oncology benchmark suite by <strong>Mathematical Oncology Lab Pakistan (MoLab Pakistan)</strong>—uniting our 67-test 1D analytical baseline (<strong>BM-001</strong>), 3D white/gray-matter resection &amp; Stupp chemoradiation engine (<strong>BM-002</strong>), and longitudinal MRI Bayesian calibration pipeline (<strong>BM-003</strong>).
       </p>
       <p class="author-bar">
         <strong>Lead Author:</strong> Dr. Seemab Mehmood (<a href="https://orcid.org/0000-0001-6769-9483" target="_blank" rel="noopener">ORCID: 0000-0001-6769-9483</a> &middot; <a href="mailto:seemabmehmood26@gmail.com">seemabmehmood26@gmail.com</a>) &nbsp;&bull;&nbsp;
@@ -707,10 +708,10 @@
         <strong>GitHub:</strong> <a href="https://github.com/molabpk" target="_blank" rel="noopener">@molabpk</a>
       </p>
       <div class="hero-actions">
-        <a class="btn btn-emerald" href="#explorer">Launch Interactive Wave Explorer</a>
-        <a class="btn btn-outline-light" href="#verification">Inspect 67/67 Verification Ledger</a>
-        <a class="btn btn-outline-light" href="assets/fisher_kpp_benchmark.svg" download>Download Vector Figure (SVG)</a>
-        <a class="btn btn-outline-light" href="assets/run_log.json" download>Download Run Log (JSON)</a>
+        <a class="btn btn-emerald" href="#bm002-bm003">Explore BM-002 (3D Therapy) &amp; BM-003 (MRI)</a>
+        <a class="btn btn-outline-light" href="#explorer">1D Interactive Wave Explorer (BM-001)</a>
+        <a class="btn btn-outline-light" href="assets/bm003_benchmark_summary.csv" download>Download BM-003 Summary (CSV)</a>
+        <a class="btn btn-outline-light" href="assets/bm002_verification_summary.json" download>Download BM-002 Metrics (JSON)</a>
       </div>
 
       <div class="kpi-grid">
@@ -739,6 +740,84 @@
   </section>
 
   <main>
+
+    <!-- NEW v2.0 SECTION: MoLab-BM-002 & MoLab-BM-003 -->
+    <section id="bm002-bm003">
+      <div class="section-eyebrow">NEW IN RELEASE v2.0 &bull; 3D Clinical Translation</div>
+      <h2>MoLab-BM-002 (3D Stupp Therapy) &amp; MoLab-BM-003 (Longitudinal MRI Benchmark)</h2>
+      <p class="section-intro">
+        Extending our verified 1D analytical foundation into 3D patient brain geometry, standard-of-care glioblastoma surgical resection + Stupp chemoradiation (60 Gy LQ radiotherapy &amp; temozolomide PK/PD), and Bayesian longitudinal MRI parameter calibration.
+      </p>
+
+      <div class="card" style="margin-bottom:1.5rem;">
+        <div class="figure-toolbar">
+          <div>
+            <span class="badge-pass">BM-002 VERIFIED</span>
+            <h3 style="margin:0.4rem 0 0.2rem;">MoLab-BM-002: 3D Anisotropic Brain Anatomy, Resection &amp; Stupp Chemoradiation</h3>
+            <p style="margin:0; font-size:0.9rem;">Harmonic-mean Finite Volumes (<em>D</em><sub>white</sub> = 5<em>D</em><sub>gray</sub>, <em>D</em><sub>csf</sub> = 0) &bull; 3D Mass Drift: <code>4.55e-15</code> &bull; WM/GM Net Front Ratio: <code>2.20&times;</code> &bull; Day-180 Stupp Suppression: <code>13.5&times;</code></p>
+          </div>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+            <a class="btn btn-subtle" href="assets/bm002_verification.png" download>Download 300-DPI Figure (PNG)</a>
+            <a class="btn btn-subtle" href="assets/bm002_verification_summary.json" download>Verification Summary (JSON)</a>
+          </div>
+        </div>
+        <img src="assets/bm002_verification.png" alt="MoLab-BM-002 3D Anisotropic Resection and Stupp Chemoradiation Verification" style="width:100%; border-radius:10px; border:1px solid var(--border);" />
+      </div>
+
+      <div class="card">
+        <div class="figure-toolbar">
+          <div>
+            <span class="badge-pass">BM-003 VERIFIED</span>
+            <h3 style="margin:0.4rem 0 0.2rem;">MoLab-BM-003: Longitudinal MRI Registration &amp; Bayesian Recurrence Calibration</h3>
+            <p style="margin:0; font-size:0.9rem;">Offline HIPAA DICOM Anonymizer + <code>SimpleITK</code> 3D Rigid Registration (2.0 mm Grid) + Parallel <code>Optuna</code> TPE Fitting &bull; T1Gd Dice: <strong>0.957</strong> (HD95 <code>1.33 mm</code>) &bull; T2-FLAIR Dice: <strong>0.965</strong> (HD95 <code>2.00 mm</code> vs. <code>3.82 mm</code> Isotropic)</p>
+          </div>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+            <a class="btn btn-subtle" href="assets/bm003_recurrence_comparison.png" download>Download MRI Comparison (PNG)</a>
+            <a class="btn btn-subtle" href="assets/bm003_benchmark_summary.csv" download>Benchmark Table (CSV)</a>
+          </div>
+        </div>
+        <img src="assets/bm003_recurrence_comparison.png" alt="MoLab-BM-003 Longitudinal MRI Recurrence Contour Comparison" style="width:100%; border-radius:10px; border:1px solid var(--border); margin-bottom:1.1rem;" />
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Model</th>
+                <th>Mean <em>D</em><sub>white</sub> (mm&sup2;/d)</th>
+                <th>Mean &rho; (1/d)</th>
+                <th>Mean <em>D</em>/&rho; (mm&sup2;)</th>
+                <th>T1Gd Dice (&gt;0.80<em>K</em>)</th>
+                <th>T2-FLAIR Dice (&gt;0.16<em>K</em>)</th>
+                <th>T1Gd HD95 (mm)</th>
+                <th>FLAIR HD95 (mm)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>BM-002 (3D Heterogeneous + Stupp)</strong></td>
+                <td class="mono">0.0862 &plusmn; 0.0496</td>
+                <td class="mono">0.0588 &plusmn; 0.0059</td>
+                <td class="mono">1.5507</td>
+                <td class="mono"><strong>0.9569 &plusmn; 0.0234</strong></td>
+                <td class="mono"><strong>0.9653 &plusmn; 0.0236</strong></td>
+                <td class="mono"><strong>1.33 &plusmn; 0.94</strong></td>
+                <td class="mono"><strong>2.00 &plusmn; 0.00</strong></td>
+              </tr>
+              <tr>
+                <td>BM-001 (Isotropic Constant-D Baseline)</td>
+                <td class="mono">0.0165 &plusmn; 0.0115</td>
+                <td class="mono">0.0439 &plusmn; 0.0066</td>
+                <td class="mono">0.3506</td>
+                <td class="mono">0.8913 &plusmn; 0.0343</td>
+                <td class="mono">0.8602 &plusmn; 0.0363</td>
+                <td class="mono">2.49 &plusmn; 0.69</td>
+                <td class="mono">3.82 &plusmn; 0.25</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
 
     <!-- 1. Executive Summary & Scientific Takeaways -->
     <section id="overview">
@@ -1120,11 +1199,12 @@ PYTHONPATH=. pytest -v</pre>
         <h3>Official Press &amp; Social Media Graphics Kit</h3>
         <p style="margin-bottom:0.9rem;">Platform-native branded visuals featuring the official MoLab Pakistan logo and verified simulation data:</p>
         <div style="display:flex; gap:0.55rem; flex-wrap:wrap;">
-          <a class="btn btn-subtle" href="assets/website-hero-banner.png" download>Website Hero Banner (1920&times;640)</a>
-          <a class="btn btn-subtle" href="assets/og-card.png" download>Open Graph / X Card (1200&times;630)</a>
-          <a class="btn btn-subtle" href="assets/linkedin-card.png" download>LinkedIn Infographic (1200&times;1200)</a>
-          <a class="btn btn-subtle" href="assets/instagram-post.png" download>Instagram Feed 4:5 (1080&times;1350)</a>
-          <a class="btn btn-subtle" href="assets/instagram-story.png" download>Instagram Story 9:16 (1080&times;1920)</a>
+          <a class="btn btn-emerald" href="assets/bm002_bm003_linkedin_poster.png" download>v2.0 LinkedIn Poster (1200&times;1200)</a>
+          <a class="btn btn-emerald" href="assets/bm002_bm003_instagram_post.png" download>v2.0 Instagram Feed 4:5 (1080&times;1350)</a>
+          <a class="btn btn-emerald" href="assets/bm002_bm003_instagram_story.png" download>v2.0 Instagram Story 9:16 (1080&times;1920)</a>
+          <a class="btn btn-subtle" href="assets/bm002_bm003_og_card.png" download>v2.0 Open Graph Card (1200&times;630)</a>
+          <a class="btn btn-subtle" href="assets/website-hero-banner.png" download>BM-001 Hero Banner (1920&times;640)</a>
+          <a class="btn btn-subtle" href="assets/linkedin-card.png" download>BM-001 LinkedIn Card</a>
           <a class="btn btn-subtle" href="assets/molab-emblem.png" download>Transparent Emblem (PNG)</a>
         </div>
       </div>
@@ -1153,7 +1233,7 @@ be011bafcfbd45ab53ee8c897ece3907b284e4719eaf66fca6cf16baec0cf2b4  results/fisher
         Organization: <a href="mailto:molabpakistan@gmail.com">molabpakistan@gmail.com</a> &bull; <a href="https://sites.google.com/view/molab-pakistan/home" target="_blank" rel="noopener">Official Website</a> &bull; <a href="https://github.com/molabpk" target="_blank" rel="noopener">GitHub @molabpk</a>
       </div>
       <div>
-        Inaugural Benchmark MoLab-BM-001 (v1.0.0) &bull; Dec 2026<br />
+        MoLab GBM Benchmark Suite (BM-001 &bull; BM-002 &bull; BM-003, v2.0.0) &bull; Dec 2026<br />
         Code: MIT License &bull; Benchmark Data &amp; Figures: CC-BY-4.0<br />
         <a href="#top">Back to top &uarr;</a>
       </div>

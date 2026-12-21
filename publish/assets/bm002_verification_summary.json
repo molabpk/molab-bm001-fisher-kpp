@@ -1,0 +1,34 @@
+{
+  "benchmark": "MoLab-BM-002",
+  "status": "PASSED",
+  "geometry_checks": {
+    "harmonic_wm_gm_mm2_day": 0.016666666666666666
+  },
+  "therapy_operator_checks": {
+    "lq_2gy_survival": 0.9305308958112057,
+    "tmz_half_life_conc": 0.5,
+    "d0_ode_rel_err": 1.5051601514831543e-15
+  },
+  "assertion_a_mass_conservation": {
+    "mass_abs_drift": 4.551914400963142e-15,
+    "mass_rel_drift": 4.551914400963142e-15
+  },
+  "assertion_b_anisotropy": {
+    "wm_reach_mm": 11.25,
+    "gm_reach_mm": 6.75,
+    "wm_gm_elongation_ratio": 1.6666666666666667,
+    "wm_gm_mass_ratio": 2.013203429052135
+  },
+  "assertion_c_clinical_stupp": {
+    "cavity_voxels": 720.0,
+    "cavity_volume_mm3": 5760.0,
+    "mass_pre_surg_cells": 303435234.5890839,
+    "mass_post_surg_cells": 96328852.43500675,
+    "mass_end_rt_day86_cells": 19314848.15042264,
+    "mass_day180_stupp_cells": 287652261.5655292,
+    "mass_day180_untreated_cells": 3885352608.1954136,
+    "post_op_margin_max_over_K": 0.15756871963227706,
+    "day180_margin_max_over_K": 0.18700559236563255
+  },
+  "figure_path": "results\\bm002_verification.png"
+}
